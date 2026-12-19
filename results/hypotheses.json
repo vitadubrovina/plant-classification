@@ -1,0 +1,35 @@
+{
+  "H1": {
+    "by_descriptor": {
+      "shape": {
+        "model": "SVM",
+        "delta": 0.6425436785436784,
+        "threshold": 0.1,
+        "supported": true
+      },
+      "texture": {
+        "model": "SVM",
+        "delta": 0.830017995892996,
+        "threshold": 0.1,
+        "supported": true
+      },
+      "margin": {
+        "model": "Random Forest",
+        "delta": 0.8148129093129094,
+        "threshold": 0.1,
+        "supported": true
+      }
+    },
+    "supported": true
+  },
+  "H2": {
+    "delta": 0.3337236903190558,
+    "threshold": 0.02,
+    "supported": true
+  },
+  "H3": {
+    "delta": 0.16639556277056267,
+    "threshold": 0.05,
+    "supported": true
+  }
+}
