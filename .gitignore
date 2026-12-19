@@ -1,0 +1,6 @@
+/.local/
+/.venv/
+/data/raw/
+__pycache__/
+.ipynb_checkpoints/
+/Курсовая_работа_требования.pdf
