@@ -1,0 +1,47 @@
+{
+  "archive_sha256": "2313a70de450a8a6b81696174f52be1c037090af53b37c6a6313f11245e5fd4c",
+  "runner_sha256": "443b1b8ecfbd2ed93508aefbe13e5405e352ab8f34296411c7795ea58f00afc6",
+  "versions": {
+    "numpy": "2.5.3",
+    "pandas": "3.0.6",
+    "scipy": "1.18.1",
+    "scikit-learn": "1.9.1",
+    "joblib": "1.6.0",
+    "threadpoolctl": "3.7.0"
+  },
+  "python": "3.13.15",
+  "jobs": 4,
+  "os": "Windows-11-10.0.26300-SP0",
+  "cpu": "AMD64 Family 23 Model 104 Stepping 1, AuthenticAMD",
+  "threadpools": [
+    {
+      "user_api": "blas",
+      "internal_api": "openblas",
+      "num_threads": 1,
+      "prefix": "libscipy_openblas",
+      "version": "0.3.34.106.0",
+      "threading_layer": "pthreads",
+      "architecture": "Haswell"
+    },
+    {
+      "user_api": "openmp",
+      "internal_api": "openmp",
+      "num_threads": 1,
+      "prefix": "vcomp",
+      "version": null
+    },
+    {
+      "user_api": "blas",
+      "internal_api": "openblas",
+      "num_threads": 1,
+      "prefix": "libscipy_openblas",
+      "version": "0.3.31.dev",
+      "threading_layer": "pthreads",
+      "architecture": "Haswell"
+    }
+  ],
+  "elapsed_seconds_this_run": 374.91492790000007,
+  "fit_seconds_all_folds": 361.042666199995,
+  "fold_evaluations": 200,
+  "runner_commit": "30c52ba9d4b97913f7de9703bb7bc4c5e9ba50e9"
+}

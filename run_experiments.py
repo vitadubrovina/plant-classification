@@ -230,7 +230,10 @@ def run(archive, output, jobs):
     metrics, predictions = [], []
     keys = ("experiment", "descriptor", "model", "n_classes", "cohort_seed", "fold")
     with threadpool_limits(limits=1), parallel_config(backend="threading"):
-        metadata["threadpools"] = threadpool_info()
+        metadata["threadpools"] = [
+            {key: value for key, value in pool.items() if key != "filepath"}
+            for pool in threadpool_info()
+        ]
         for key, data, split in tasks(datasets):
             checkpoint = checkpoint_dir / signature / ("_".join(map(str, key)) + ".json")
             if checkpoint.exists():
